@@ -12,11 +12,11 @@ Fawkes is controlled by a single computer running the 2015 FRC Driver Station an
 * B Button(button 2) - Setpoint - step height
 * X Button(button 3) - Setpoint - Two tote height
 * Y Button(button 4)  - Setpoint - one tote height
-* Right trigger - Lift "nudge" down. While in setpoint mode, press this to adjust the elevator's setpoint below its target point. Useful for scoring or pickup maneuvers. 
+* Right trigger - Lift "nudge" down. While in setpoint mode, press this to adjust the elevator's setpoint below its target point. Useful for scoring or pickup maneuvers. The actual adjustment distance is proportional to the angle of the trigger button. Push harder for more adjust, etc. 
 
 **SmartDashboard Controls**
 * On the right side of the SmartDashboard software, there exists a series of radio buttons for selecting the autonomous mode to run. Remember to set this before the match!
 
 **Feedback to drivers**
 * SmartDashboard graphs - On the left half of the smartdashboard display, there exists a series of diagnostic indicators and graphs to show the status of the systems and sensors. Currently, there are graphs for: Elevator current, drivetrain current, total robot current, drivetrain heading from gyro, drivetrain position from encoder, elevator position, and boolean indicators for the elevator's upper and lower limit switches.
-* Operator controller - The X-Box 360 controller has two motors to create a rumble function within the controller. On the operator, 250ms pulses of rumble indicate the elevator hitting it's lower limit and calibrating and the elevator reaching its target setpoint. 
+* Operator controller - The X-Box 360 controller has two motors to create a rumble function within the controller. On the operator, 250ms pulses of rumble indicate the elevator hitting it's lower limit and the elevator reaching its target setpoint. 
