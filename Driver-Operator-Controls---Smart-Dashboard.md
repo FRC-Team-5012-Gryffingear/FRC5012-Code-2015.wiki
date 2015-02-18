@@ -12,6 +12,7 @@ Fawkes is controlled by a single computer running the 2015 FRC Driver Station an
 * B Button(button 2) - Setpoint - step height
 * X Button(button 3) - Setpoint - Two tote height
 * Y Button(button 4)  - Setpoint - one tote height
+* Start Button(button 8) - Disable elevator. 
 * Right trigger - Lift "nudge" down. While in setpoint mode, press this to adjust the elevator's setpoint below its target point. Useful for scoring or pickup maneuvers. The actual adjustment distance is proportional to the angle of the trigger button. Push harder for more adjust, etc. 
 
 **SmartDashboard Controls**
